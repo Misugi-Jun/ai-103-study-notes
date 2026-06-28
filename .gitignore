@@ -1,0 +1,23 @@
+﻿# Entorno virtual
+.venv/
+
+# Variables de entorno — NUNCA al repo
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribución / packaging
+dist/
+build/
+*.egg-info/
